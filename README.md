@@ -93,12 +93,6 @@ go build -o bin/dockerfilelint ./cmd/dockerfilelint
 for f in testdata/dockerfiles/*.dockerfile; do ./bin/dockerfilelint -f "$f" || true; done
 ```
 
-### Документация
-
-- Чек-лист и правила: [docs/RECOMMENDATIONS.md](/Users/victornechaev/GolandProjects/mai_practice/docs/RECOMMENDATIONS.md)
-- Алгоритм: [docs/ALGORITHM.md](/Users/victornechaev/GolandProjects/mai_practice/docs/ALGORITHM.md)
-- Отчёт по практике: [README_ОТЧЁТ_ПРАКТИКА.md](/Users/victornechaev/GolandProjects/mai_practice/README_ОТЧЁТ_ПРАКТИКА.md)
-
 ### Ограничения
 
 Проект не заменяет `docker build`, сканеры образов и mature-линтеры вроде `hadolint`. Парсер остаётся упрощённым и не покрывает весь синтаксис современных heredoc-конструкций Dockerfile 1.4+, а часть правил основана на эвристиках, чтобы сохранить понятность и компактность учебного инструмента.
