@@ -1,0 +1,4 @@
+bin/
+.cache/
+*.fixed
+.DS_Store
